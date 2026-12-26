@@ -1,0 +1,6 @@
+interface:
+  display_name: "Галь — детектор калек"
+  short_description: "Точечный поиск калек с сохранением смысла текста"
+  default_prompt: "$gal проверь русскоязычный текст на кальки и предложи только значимые точечные правки в чате."
+policy:
+  allow_implicit_invocation: true
